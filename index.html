@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jowo — bahasa pemrograman berbahasa Jawa</title>
+<meta name="description" content="Jowo adalah bahasa pemrograman yang kata kuncinya memakai bahasa Jawa, dengan pemeriksa Hansip, framework Laras, dan dokumentasi bahasa Indonesia.">
+<style>
+:root{--bg:#0d0f12;--panel:#161a20;--panel2:#1c2129;--teks:#e8eaed;--redup:#a7adb8;--amber:#f5b53f;--garis:#2a303a;--kode:#0a0c0f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--teks);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--amber);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;background:rgba(13,15,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--garis);z-index:5}
+nav{max-width:1080px;margin:auto;padding:14px 20px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;color:var(--teks)}.logo b{color:var(--amber)}
+nav .tautan{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}nav .tautan a{color:var(--redup)}
+main{max-width:1080px;margin:auto;padding:0 20px 70px}
+.hero{padding:72px 0 46px;text-align:center}
+.hero h1{font-size:clamp(40px,8vw,72px);margin:0;line-height:1.05}
+.hero .slogan{color:var(--amber);font-size:clamp(18px,3.4vw,26px);margin:14px 0}
+.hero p{color:var(--redup);max-width:680px;margin:0 auto 28px}
+.tombol{display:inline-block;padding:12px 24px;border-radius:999px;background:var(--amber);color:#1a1405;font-weight:700;margin:4px}
+.tombol.kedua{background:var(--panel2);color:var(--teks);border:1px solid var(--garis)}
+section{padding:44px 0 8px}h2{font-size:30px;margin:0 0 8px}h3{margin:26px 0 10px}
+.lead{color:var(--redup);max-width:760px}
+pre{background:var(--kode);border:1px solid var(--garis);border-radius:14px;padding:18px;overflow-x:auto;line-height:1.55}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre code{color:#d7e0ea}.kw{color:var(--amber)}
+.kartu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:20px}
+.kartu article{background:var(--panel);border:1px solid var(--garis);border-radius:16px;padding:20px}
+.kartu h3{margin-top:0}.kartu p{color:var(--redup);margin:0}
+.kata-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:14px}
+.kata{background:var(--panel);border:1px solid var(--garis);border-radius:12px;padding:10px 14px;display:flex;flex-direction:column}
+.kata code{color:var(--amber);font-weight:700}.kata span{color:var(--redup);font-size:14px}
+.unduh{background:var(--panel);border:1px solid var(--garis);border-radius:16px;padding:22px;margin-top:18px}
+.unduh ul{margin:8px 0;padding-left:20px;color:var(--redup)}
+footer{border-top:1px solid var(--garis);color:var(--redup);text-align:center;padding:28px 20px}
+@media(max-width:640px){nav .tautan{margin-left:0}}
+</style>
+</head>
+<body>
+<header><nav>
+<a class="logo" href="#awal">J<b>o</b>wo</a>
+<div class="tautan">
+<a href="#sintaks">Sintaks</a><a href="#kata-kunci">57 Kata Kunci</a><a href="#hansip">Hansip</a><a href="#laras">Laras</a><a href="#unduh">Unduh</a><a href="#dokumentasi">Dokumentasi</a>
+</div></nav></header>
+<main id="awal">
+<div class="hero">
+<h1>Jowo</h1>
+<div class="slogan">Kulo tiang Jowo, </div>
+<p>Bahasa pemrograman yang kata kuncinya memakai bahasa Jawa sehari-hari. Dokumentasinya berbahasa Indonesia, sintaks dan pesan galatnya tetap bahasa Jawa.</p>
+<a class="tombol" href="#unduh">Unduh Jowo v0.47.1</a>
+<a class="tombol kedua" href="#dokumentasi">Baca dokumentasi</a>
+</div>
+
+<section id="sintaks">
+<h2>Sintaks</h2>
+<p class="lead">Program pertama cukup beberapa baris. Fungsi ditulis dengan kata <code>fungsi</code>, variabel dibuat dengan <code>iki</code>, dan keluaran dicetak dengan <code>nulis</code>.</p>
+<pre><code><span class="kw">fungsi</span> sapa(jeneng: tulisan) -&gt; tulisan:
+    <span class="kw">mbalekake</span> "Sugeng rawuh, " + jeneng
+
+<span class="kw">iki</span> pesen = sapa("donya")
+<span class="kw">nulis</span> pesen
+
+<span class="kw">kanggo</span> i <span class="kw">ing</span> 1 <span class="kw">nganti</span> 5:
+    <span class="kw">yen</span> i % 2 == 0:
+        <span class="kw">nulis</span> i, "genep"
+    <span class="kw">liyane</span>:
+        <span class="kw">nulis</span> i, "ganjil"</code></pre>
+<div class="kartu">
+<article><h3>Native</h3><p>Berkas .jowo dikompile menjadi program native untuk Linux x86_64, Linux aarch64, dan Windows x86_64.</p></article>
+<article><h3>Editor sendiri</h3><p>IDE editor dalam paket bahasa pemrograman.</p></article>
+<article><h3>Mengikuti gaya penulisan python </h3><p>Di tulis dari bahasa jawa menghasilkan file binari elf . exe windows PE.</p></article>
+</div>
+</section>
+
+<section id="kata-kunci">
+<h2>57 kata kunci</h2>
+<p class="lead">Seluruhnya 57 kata aktif dan kontekstual. Setiap kata berfungsi nyata dan dijelaskan satu per satu di dokumentasi, lengkap dengan contoh yang bisa dijalankan.</p>
+<h3>Kata inti (21)</h3>
+<div class="kata-grid"><div class="kata"><code>nulis</code><span>mencetak</span></div><div class="kata"><code>iki</code><span>membuat variabel</span></div><div class="kata"><code>yen</code><span>jika</span></div><div class="kata"><code>liyane</code><span>jalan lainnya</span></div><div class="kata"><code>nalika</code><span>selama</span></div><div class="kata"><code>kanggo</code><span>untuk setiap</span></div><div class="kata"><code>ing</code><span>di dalam</span></div><div class="kata"><code>nganti</code><span>sampai</span></div><div class="kata"><code>fungsi</code><span>fungsi</span></div><div class="kata"><code>mbalekake</code><span>mengembalikan nilai</span></div><div class="kata"><code>bener</code><span>benar</span></div><div class="kata"><code>salah</code><span>salah</span></div><div class="kata"><code>lan</code><span>dan</span></div><div class="kata"><code>utawa</code><span>atau</span></div><div class="kata"><code>ora</code><span>tidak</span></div><div class="kata"><code>wangun</code><span>bentuk data</span></div><div class="kata"><code>pamilih</code><span>salah satu pilihan</span></div><div class="kata"><code>cocogake</code><span>mencocokkan pilihan</span></div><div class="kata"><code>owah</code><span>boleh diubah</span></div><div class="kata"><code>nganggo</code><span>memakai modul</span></div><div class="kata"><code>dadi</code><span>sebagai alias</span></div></div>
+<h3>Kata resmi tambahan (6)</h3>
+<div class="kata-grid"><div class="kata"><code>watak</code><span>janji kemampuan</span></div><div class="kata"><code>nglakoni</code><span>memenuhi janji</span></div><div class="kata"><code>awake</code><span>dirinya sendiri</span></div><div class="kata"><code>Awake</code><span>tipe dirinya sendiri</span></div><div class="kata"><code>kosong</code><span>tanpa nilai hasil</span></div><div class="kata"><code>wadah</code><span>variabel selama program berjalan</span></div></div>
+<h3>Kata kontekstual (30)</h3>
+<div class="kata-grid"><div class="kata"><code>bebarengan</code><span>pekerjaan yang bisa ditunggu</span></div><div class="kata"><code>ngenteni</code><span>menunggu hasil</span></div><div class="kata"><code>njero</code><span>fungsi pustaka tepercaya</span></div><div class="kata"><code>turunan</code><span>kemampuan buatan kompiler</span></div><div class="kata"><code>jinising</code><span>tipe terkait</span></div><div class="kata"><code>nyekel</code><span>tangkapan yang jelas</span></div><div class="kata"><code>pindhah</code><span>memindahkan isi</span></div><div class="kata"><code>dinamis</code><span>nilai dari tipe berbeda</span></div><div class="kata"><code>simbol</code><span>nama asli di pustaka C</span></div><div class="kata"><code>variadic</code><span>argumen sisa pustaka C</span></div><div class="kata"><code>selawase</code><span>hidup selamanya</span></div><div class="kata"><code>mandheg</code><span>berhenti dari perulangan</span></div><div class="kata"><code>terusake</code><span>lanjut putaran berikutnya</span></div><div class="kata"><code>tetep</code><span>nilai tetap sejak kompile</span></div><div class="kata"><code>publik</code><span>boleh dipakai dari luar</span></div><div class="kata"><code>modul</code><span>ruang nama sebaris</span></div><div class="kata"><code>makro</code><span>pembangkit kode</span></div><div class="kata"><code>bebaya</code><span>blok berisiko terbatas</span></div><div class="kata"><code>njaba</code><span>fungsi pustaka pengguna</span></div><div class="kata"><code>ngasilake</code><span>menghasilkan bertahap</span></div><div class="kata"><code>coba</code><span>mencoba, tangani gagalnya</span></div><div class="kata"><code>gabungan</code><span>satu tempat, beberapa tafsir</span></div><div class="kata"><code>paket</code><span>dependensi proyek lain</span></div><div class="kata"><code>gawan</code><span>nilai bawaan</span></div><div class="kata"><code>ngendi</code><span>batas tipe</span></div><div class="kata"><code>dhewe</code><span>paket sendiri</span></div><div class="kata"><code>tandha</code><span>label perulangan</span></div><div class="kata"><code>abstrak</code><span>bentuk dasar belum lengkap</span></div><div class="kata"><code>warisan</code><span>mewarisi bentuk dasar</span></div><div class="kata"><code>aman</code><span>terbukti aman</span></div></div>
+</section>
+
+<section id="hansip">
+<h2>Hansip</h2>
+<p class="lead">Hansip adalah pemeriksa Jowo sebelum binari dibuat. Sintaks, modul, nama, tipe, dan pinjaman diperiksa lebih dulu. Kode yang ditolak diawali pesan yang jelas, disertai sebab dan petunjuk perbaikannya dalam bahasa Jawa.</p>
+<pre><code>Bosok! Kode mu bosok!
+Sebab: ...
+Ndandani: ...</code></pre>
+<p class="lead">Galat lingkungan, misalnya berkas yang tidak ditemukan, dilaporkan apa adanya dan tidak dibosokkan.</p>
+</section>
+
+<section id="laras">
+<h2>Laras</h2>
+<p class="lead">Laras adalah framework web di atas inti Jowo. Rute, template bertipe, model dan database, migrasi, sesi login, dan antrean pekerjaan tersedia dalam satu program. Runtime async adalah milik inti Jowo, Laras memakainya sebagai framework.</p>
+<pre><code>jowo laras mlaku
+jowo laras bangun</code></pre>
+</section>
+
+<section id="unduh">
+<h2>Unduh</h2>
+<p class="lead">Rilis publik terakhir adalah Jowo v0.47.1, dengan paket lengkap 14 berkas.</p>
+<div class="unduh">
+<p><a class="tombol" href="https://github.com/lidienindia66-lab/jowo-lang/releases/tag/v0.47.1">Release Jowo v0.47.1 di GitHub</a></p>
+<ul>
+<li>Linux: paket .deb aarch64 dan amd64, RPM aarch64 dan x86_64 bertanda tangan kunci GPG proyek.</li>
+<li>Windows x86_64: paket .tar.gz.</li>
+<li>Source bahasa, source IDE, dan contoh terpisah.</li>
+<li>Skrip pasang, uji, bootstrap, dan pasang RPM, kunci publik, serta SHA256SUMS.</li>
+</ul>
+<p>Perintah pasang Linux:</p>
+<pre><code>bash pasang-jowo-0.47.1.sh &amp;&amp; bash uji-jowo-0.47.1.sh</code></pre>
+</div>
+</section>
+
+<section id="dokumentasi">
+<h2>Dokumentasi</h2>
+<p class="lead">Dokumentasi berbahasa Indonesia dan disusun bertahap, dari program pertama sampai framework Laras. Sintaks dan istilah kode tetap bahasa Jawa.</p>
+<div class="kartu">
+<article><h3>Mulai</h3><p><a href="https://github.com/lidienindia66-lab/jowo-lang/blob/main/dokumentasi/01-mulai-15-menit.md">Mulai dalam 15 menit</a>, lalu dasar tipe dan variabel.</p></article>
+<article><h3>Kata kunci</h3><p><a href="https://github.com/lidienindia66-lab/jowo-lang/blob/main/dokumentasi/30-kata-kunci.md">57 kata kunci</a> dijelaskan satu per satu dengan contoh.</p></article>
+<article><h3>Laras</h3><p><a href="https://github.com/lidienindia66-lab/jowo-lang/blob/main/dokumentasi/27-laras.md">Framework Laras</a> dan async inti Jowo.</p></article>
+<article><h3>Semua bab</h3><p><a href="https://github.com/lidienindia66-lab/jowo-lang/blob/main/dokumentasi/README.md">Indeks dokumentasi</a> dan <a href="https://github.com/lidienindia66-lab/jowo-lang">repositori Jowo</a>.</p></article>
+</div>
+</section>
+</main>
+<footer>Jowo-lang — javanese programing . Dokumentasi berbahasa Indonesia, sintaks berbahasa Jawa.</footer>
+</body>
+</html>
