@@ -42,14 +42,14 @@ footer{border-top:1px solid var(--garis);color:var(--redup);text-align:center;pa
 <header><nav>
 <a class="logo" href="#awal">J<b>o</b>wo</a>
 <div class="tautan">
-<a href="#sintaks">Sintaks</a><a href="#kata-kunci">57 Kata Kunci</a><a href="#hansip">Hansip</a><a href="#laras">Laras</a><a href="#ide">IDE</a><a href="#unduh">Unduh</a><a href="#dokumentasi">Dokumentasi</a>
+<a href="#sintaks">Sintaks</a><a href="#kata-kunci">57 Kata Kunci</a><a href="#hansip">Hansip</a><a href="#laras">Laras</a><a href="#ide">IDE</a><a href="#pedaringan">Pedaringan</a><a href="#unduh">Unduh</a><a href="#dokumentasi">Dokumentasi</a>
 </div></nav></header>
 <main id="awal">
 <div class="hero">
 <h1>Jowo</h1>
 <div class="slogan">Kulo tiang Jowo, </div>
 <p>Bahasa pemrograman yang kata kuncinya memakai bahasa Jawa sehari-hari. Dokumentasinya berbahasa Indonesia, sintaks dan pesan galatnya tetap bahasa Jawa.</p>
-<a class="tombol" href="#unduh">Unduh Jowo terbaru</a>
+<a class="tombol" href="#unduh">Unduh Jowo v0.50.1</a>
 <a class="tombol kedua" href="#dokumentasi">Baca dokumentasi</a>
 </div>
 
@@ -96,33 +96,46 @@ Ndandani: ...</code></pre>
 
 <section id="laras">
 <h2>Laras</h2>
-<p class="lead">Laras adalah framework web di atas inti Jowo. Rute, template bertipe, model dan database, migrasi, sesi login, dan antrean pekerjaan tersedia dalam satu program. Runtime async adalah milik inti Jowo, Laras memakainya sebagai framework.</p>
+<p class="lead">Laras adalah framework web di atas inti Jowo. Rute, template bertipe, model dengan penyimpanan Pedaringan, migrasi, sesi login, dan antrean pekerjaan tersedia dalam satu program. Runtime async adalah milik inti Jowo, Laras memakainya sebagai framework.</p>
 <pre><code>jowo laras mlaku
 jowo laras bangun</code></pre>
 </section>
 
 <section id="ide">
 <h2>IDE Jowo</h2>
-<p class="lead">Paket Jowo menyertakan editor sendiri untuk menulis, memeriksa, menjalankan, dan membangun program .jowo. Pohon proyek, tab berkas, panel Hansip, dan tombol Jalan serta Bangun berada dalam satu jendela.</p>
+<p class="lead">Paket Jowo menyertakan editor sendiri untuk menulis, memeriksa, menjalankan, dan membangun program .jowo. Pohon proyek, tab berkas, panel Hansip, dan tombol Jalan serta Bangun berada dalam satu jendela. Jendelanya bisa diperbesar sampai layar penuh (F11), sudutnya sedikit bulat, dan teks editor bisa digulir dengan roda maupun bilah gulir tetikus.</p>
 <figure class="ide-gambar">
 <img src="ide-jowo-baru.png" alt="Tangkapan layar IDE Jowo v0.48.0 membuka program contoh berkode fungsi" loading="lazy">
 <figcaption>IDE Jowo v0.48.0 membuka program contoh berkode fungsi. Tampilan dapat berbeda mengikuti tema yang dipakai.</figcaption>
 </figure>
 </section>
 
+<section id="pedaringan">
+<h2>Pedaringan</h2>
+<p class="lead">Pedaringan adalah basis data khusus Jowo dengan berkas .pdn. Penyimpanan data program Jowo memakai Pedaringan, termasuk data Laras di berkas laras.pdn. Transaksinya atomik lewat WAL, tiap halaman diperiksa CRC32, dan integritasnya bisa diperiksa serta dirapikan dengan vakum.</p>
+<pre><code><span class="kw">nganggo</span> pedaringan
+
+pedaringan.bukak("contoh.pdn")
+pedaringan.simpen("jeneng", "Sari")
+pedaringan.tutup()</code></pre>
+<p class="lead">Paket Jowo v0.50.1 menyertakan Pedaringan Explorer, penjelajah database .pdn untuk Windows dan Linux. Klik dua kali berkas .pdn atau buka shortcut Pedaringan untuk melihat daftar kunci dan isinya, menambah, mengubah, dan menghapus kunci, memeriksa integritas, serta vakum. Ikonnya memakai aksara Jawa ꦗꦮ.</p>
+</section>
+
 <section id="unduh">
 <h2>Unduh</h2>
-<p class="lead">Rilis terbaru Jowo: Linux v0.49.4 dan Windows v0.49.3. Unduh langsung dari alamat di bawah ini.</p>
+<p class="lead">Rilis terbaru adalah Jowo v0.50.1, satu versi untuk Windows dan Linux, lengkap dengan Pedaringan Explorer. Unduh langsung dari alamat di bawah ini.</p>
 <div class="unduh">
-<p><a class="tombol" href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.49.3/Setup-Jowo-Windows-x64-v0.49.3.exe">Unduh Setup Jowo Windows v0.49.3 (.exe)</a> <a class="tombol kedua" href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.49.3/jowo-windows-amd64-v0.49.3.tar.gz">Paket Windows v0.49.3 (.tar.gz)</a></p>
+<p><a class="tombol" href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.50.1/Setup-Jowo-Windows-x64-v0.50.1.exe">Unduh Setup Jowo Windows v0.50.1 (.exe)</a> <a class="tombol kedua" href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.50.1/jowo-windows-amd64-v0.50.1.tar.gz">Paket Windows v0.50.1 (.tar.gz)</a></p>
 <ul>
-<li>Linux v0.49.4 — Debian/Ubuntu: <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.49.4/jowo-linux-amd64-v0.49.3.deb">jowo-linux-amd64-v0.49.3.deb</a> · <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.49.4/jowo-linux-aarch64-v0.49.3.deb">jowo-linux-aarch64-v0.49.3.deb</a></li><li>Linux v0.49.4 — Fedora: <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.49.4/jowo-linux-fedora-x86_64-v0.49.3.rpm">jowo-linux-fedora-x86_64-v0.49.3.rpm</a> · <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.49.4/jowo-linux-fedora-aarch64-v0.49.3.rpm">jowo-linux-fedora-aarch64-v0.49.3.rpm</a></li>
-<li>Windows v0.49.3 x64: <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.49.3/Setup-Jowo-Windows-x64-v0.49.3.exe">Setup-Jowo-Windows-x64-v0.49.3.exe</a> · paket <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.49.3/jowo-windows-amd64-v0.49.3.tar.gz">jowo-windows-amd64-v0.49.3.tar.gz</a></li>
-<li>Nama berkas Linux pada rilis v0.49.4 masih memuat v0.49.3; itu memang nama aset resminya di GitHub.</li><li>Halaman rilis: <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/tag/v0.49.4">Release Linux v0.49.4</a> · <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/tag/v0.49.3">Release Windows v0.49.3</a>.</li>
+<li>Windows x64: <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.50.1/Setup-Jowo-Windows-x64-v0.50.1.exe">Setup-Jowo-Windows-x64-v0.50.1.exe</a> · paket <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.50.1/jowo-windows-amd64-v0.50.1.tar.gz">jowo-windows-amd64-v0.50.1.tar.gz</a></li>
+<li>Linux — Debian/Ubuntu: <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.50.1/jowo-linux-amd64-v0.50.1.deb">jowo-linux-amd64-v0.50.1.deb</a> · <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.50.1/jowo-linux-aarch64-v0.50.1.deb">jowo-linux-aarch64-v0.50.1.deb</a></li>
+<li>Linux — Fedora: <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.50.1/jowo-linux-fedora-x86_64-v0.50.1.rpm">jowo-linux-fedora-x86_64-v0.50.1.rpm</a> · <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/download/v0.50.1/jowo-linux-fedora-aarch64-v0.50.1.rpm">jowo-linux-fedora-aarch64-v0.50.1.rpm</a></li>
+<li>Source, contoh, skrip pasang dan uji, kunci publik, serta SHA256SUMS ada di halaman rilis.</li>
+<li>Halaman rilis: <a href="https://github.com/lidienindia66-lab/jowo-lang/releases/tag/v0.50.1">Release Jowo v0.50.1</a>.</li>
 <li>Pilih berkas sesuai sistem dan arsitektur: Windows memakai Setup .exe atau paket .tar.gz, Debian/Ubuntu memakai .deb, Fedora memakai .rpm.</li>
 </ul>
 <p>Alamat unduhan di atas adalah tautan langsung ke aset Release di GitHub.</p>
-<!-- Unduhan: Windows v0.49.3, Linux v0.49.4 -->
+<!-- Unduhan: Jowo v0.50.1 Windows dan Linux -->
 </div>
 </section>
 
@@ -133,6 +146,7 @@ jowo laras bangun</code></pre>
 <article><h3>Mulai</h3><p><a href="https://github.com/lidienindia66-lab/jowo-lang/blob/main/dokumentasi/01-mulai-15-menit.md">Mulai dalam 15 menit</a>, lalu dasar tipe dan variabel.</p></article>
 <article><h3>Kata kunci</h3><p><a href="https://github.com/lidienindia66-lab/jowo-lang/blob/main/dokumentasi/30-kata-kunci.md">57 kata kunci</a> dijelaskan satu per satu dengan contoh.</p></article>
 <article><h3>Laras</h3><p><a href="https://github.com/lidienindia66-lab/jowo-lang/blob/main/dokumentasi/27-laras.md">Framework Laras</a> dan async inti Jowo.</p></article>
+<article><h3>Pedaringan</h3><p><a href="https://github.com/lidienindia66-lab/jowo-lang/blob/main/dokumentasi/34-pedaringan.md">Basis data Pedaringan .pdn</a> dan Pedaringan Explorer.</p></article>
 <article><h3>Semua bab</h3><p><a href="https://github.com/lidienindia66-lab/jowo-lang/blob/main/dokumentasi/README.md">Indeks dokumentasi</a> dan <a href="https://github.com/lidienindia66-lab/jowo-lang">repositori Jowo</a>.</p></article>
 </div>
 </section>
